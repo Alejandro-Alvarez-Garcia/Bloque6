@@ -6,8 +6,9 @@ INSERT INTO categoria (nombre, descripcion, tarifa_base) VALUES
 ('SUV', 'Vehículo todo terreno', 60.00);
 
 INSERT INTO empleado (nombre_completo, numero_empleado, fecha_nacimiento, telefono, username, password, rol, activo) VALUES
-('Juan Pérez García', 'EMP-001', '1985-03-15', '555-1001', 'jperez', '$2a$10$N.zmdr9k7uOCQb3175FKa.O3nYV5Kz7v6J8K9L0M1N2O3P4Q5R6S', 'EMPLOYEE', TRUE),
-('María López Sánchez', 'EMP-002', '1990-07-22', '555-1002', 'mlopez', '$2a$10$N.zmdr9k7uOCQb3175FKa.O3nYV5Kz7v6J8K9L0M1N2O3P4Q5R6S', 'EMPLOYEE', TRUE);
+('Juan Pérez García', 'EMP-001', '1985-03-15', '555-1001', 'jperez', '$2b$10$W5Xrakc7xkuvHmAcV/TEM.jw45r9MxFHPOL3dUZdWvagXV1xNQMx6', 'EMPLOYEE', TRUE),
+('María López Sánchez', 'EMP-002', '1990-07-22', '555-1002', 'mlopez', '$2b$10$W5Xrakc7xkuvHmAcV/TEM.jw45r9MxFHPOL3dUZdWvagXV1xNQMx6', 'EMPLOYEE', TRUE);
+-- Contraseñas semilla: password123 
 
 INSERT INTO cliente (nombre_completo, direccion, fecha_nacimiento, telefono) VALUES
 ('Carlos Ramírez', 'Av. Principal 123, Ciudad', '1980-01-10', '555-2001'),
