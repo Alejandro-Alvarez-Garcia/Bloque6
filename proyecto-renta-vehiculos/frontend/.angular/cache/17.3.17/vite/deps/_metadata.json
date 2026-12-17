@@ -1,0 +1,67 @@
+{
+  "hash": "8e8c4017",
+  "configHash": "66f2cd79",
+  "lockfileHash": "d0517aa5",
+  "browserHash": "65c9f3d3",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "8631f8dd",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "8b78ef48",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "56d95588",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "2e88182a",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "44eb37b4",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "4c370ba8",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "f266dbc2",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-LOH67RJW": {
+      "file": "chunk-LOH67RJW.js"
+    },
+    "chunk-5RQ7KHCK": {
+      "file": "chunk-5RQ7KHCK.js"
+    },
+    "chunk-M4WLT562": {
+      "file": "chunk-M4WLT562.js"
+    },
+    "chunk-CL74PZWB": {
+      "file": "chunk-CL74PZWB.js"
+    },
+    "chunk-DIZ6QTAZ": {
+      "file": "chunk-DIZ6QTAZ.js"
+    }
+  }
+}

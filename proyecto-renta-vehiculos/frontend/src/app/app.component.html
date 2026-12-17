@@ -1,0 +1,17 @@
+<nav class="navbar" *ngIf="isAuthenticated()">
+  <div class="brand">Renta de Vehículos</div>
+  <div class="links">
+    <a [routerLink]="['/clientes']">Clientes</a>
+    <a [routerLink]="['/vehiculos']">Vehículos</a>
+    <a [routerLink]="['/categorias']">Categorías</a>
+    <a [routerLink]="['/empleados']">Empleados</a>
+    <a [routerLink]="['/rentas']">Rentas</a>
+    <a [routerLink]="['/devoluciones']">Devoluciones</a>
+    <a [routerLink]="['/reportes']">Reportes</a>
+    <button class="btn btn-danger" (click)="logout()">Salir</button>
+  </div>
+</nav>
+
+<main class="container">
+  <router-outlet></router-outlet>
+</main>

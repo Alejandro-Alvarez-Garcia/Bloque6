@@ -1,0 +1,16 @@
+<div class="card">
+  <h2>Reportes Operativos</h2>
+  <button class="btn btn-primary" (click)="cargar()">Actualizar</button>
+  <p *ngIf="cargando">Cargando...</p>
+  <table *ngIf="reporte && reporte.rentas_totales != null">
+    <thead><tr><th>Métrica</th><th>Valor</th></tr></thead>
+    <tbody>
+      <tr><td>Rentas totales</td><td>{{ reporte.rentas_totales }}</td></tr>
+      <tr><td>Rentas activas</td><td>{{ reporte.rentas_activas }}</td></tr>
+      <tr><td>Rentas finalizadas</td><td>{{ reporte.rentas_finalizadas }}</td></tr>
+      <tr><td>Vehículos totales</td><td>{{ reporte.vehiculos_totales }}</td></tr>
+      <tr><td>Vehículos disponibles</td><td>{{ reporte.vehiculos_disponibles }}</td></tr>
+      <tr><td>Vehículos rentados</td><td>{{ reporte.vehiculos_rentados }}</td></tr>
+    </tbody>
+  </table>
+</div>

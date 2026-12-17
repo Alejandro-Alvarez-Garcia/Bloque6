@@ -1,0 +1,45 @@
+<div class="card">
+  <h2>Gestión de Empleados</h2>
+  <div class="alert alert-success" *ngIf="mensaje">{{ mensaje }}</div>
+
+  <h3>Nuevo / Editar Empleado</h3>
+  <form (submit)="guardar()">
+    <div class="form-group">
+      <label>Nombre completo</label>
+      <input type="text" [(ngModel)]="nuevo.nombreCompleto" name="nombreCompleto" required />
+    </div>
+    <div class="form-group">
+      <label>Número de empleado</label>
+      <input type="text" [(ngModel)]="nuevo.numeroEmpleado" name="numeroEmpleado" required />
+    </div>
+    <div class="form-group">
+      <label>Fecha de nacimiento</label>
+      <input type="date" [(ngModel)]="nuevo.fechaNacimiento" name="fechaNacimiento" required />
+    </div>
+    <div class="form-group">
+      <label>Teléfono</label>
+      <input type="text" [(ngModel)]="nuevo.telefono" name="telefono" required />
+    </div>
+    <div class="form-group">
+      <label>Usuario</label>
+      <input type="text" [(ngModel)]="nuevo.username" name="username" required />
+    </div>
+    <div class="form-group">
+      <label>Contraseña</label>
+      <input type="password" [(ngModel)]="nuevo.password" name="password" required />
+    </div>
+    <button type="submit" class="btn btn-primary">{{ editando ? 'Actualizar' : 'Guardar' }}</button>
+    <button type="button" class="btn" (click)="cancelar()">Cancelar</button>
+  </form>
+
+  <h3>Lista de Empleados</h3>
+  <table>
+    <thead><tr><th>Nombre</th><th>Número</th><th>Usuario</th><th>Rol</th><th>Acciones</th></tr></thead>
+    <tbody>
+      <tr *ngFor="let e of empleados">
+        <td>{{ e.nombreCompleto }}</td><td>{{ e.numeroEmpleado }}</td><td>{{ e.username }}</td><td>{{ e.rol }}</td>
+        <td><button class="btn" (click)="editar(e)">Editar</button> <button class="btn btn-danger" (click)="eliminar(e.id!)">Eliminar</button></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
