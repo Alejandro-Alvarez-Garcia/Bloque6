@@ -143,10 +143,10 @@ Esto levanta PostgreSQL en el puerto 5432.
 ┌─────────────────────────────────────────────────────────────────┐
 │                         CLIENTE (Navegador)                     │
 │  Angular 17.3 + Vite  │  Puerto 4200                            │
-│  - Componentes Standalone                                          │
-│  - Servicios (AuthService, ApiService)                             │
-│  - Interceptor JWT                                                 │
-│  - Guards de autenticación                                         │
+│  - Componentes Standalone                                       │
+│  - Servicios (AuthService, ApiService)                          │
+│  - Interceptor JWT                                              │
+│  - Guards de autenticación                                      │
 └─────────────────────────────────────────────────────────────────┘
                               │ HTTP/REST (JSON)
                               │ localhost:8080
@@ -154,10 +154,10 @@ Esto levanta PostgreSQL en el puerto 5432.
 ┌─────────────────────────────────────────────────────────────────┐
 │                      SERVIDOR (Backend)                         │
 │  Spring Boot 3 + Java 17  │  Puerto 8080                        │
-│  - Controladores REST                                            │
-│  - Servicios de negocio                                          │
-│  - Spring Security + JWT                                         │
-│  - Repositorios JPA                                              │
+│  - Controladores REST                                           │
+│  - Servicios de negocio                                         │
+│  - Spring Security + JWT                                        │
+│  - Repositorios JPA                                             │
 └─────────────────────────────────────────────────────────────────┘
                               │ JDBC
                               │ localhost:5432
@@ -165,8 +165,8 @@ Esto levanta PostgreSQL en el puerto 5432.
 ┌─────────────────────────────────────────────────────────────────┐
 │                     BASE DE DATOS                               │
 │  PostgreSQL 17  │  rentas_db                                    │
-│  - Tablas: empleado, cliente, vehiculo,                          │
-│    categoria, renta, devolucion                                  │
+│  - Tablas: empleado, cliente, vehiculo,                         │
+│    categoria, renta, devolucion                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -190,9 +190,9 @@ Usuario       Frontend              Backend (Spring Security)     Base de Datos
 ─────         ────────              ─────────────────────────     ─────────────
   │               │                           │                           │
   │── login() ───►│                           │                           │
-  │               │── POST /auth/login ───────►│                           │
-  │               │                           │── authenticate() ───────►│
-  │               │                           │◄──── valid credentials   │
+  │               │── POST /auth/login ──────►│                           │
+  │               │                           │── authenticate() ────────►│
+  │               │                           │◄──── valid credentials    │
   │               │                           │                           │
   │               │                           │── generateToken()         │
   │               │                           │                           │
@@ -201,10 +201,10 @@ Usuario       Frontend              Backend (Spring Security)     Base de Datos
   │── guardar en  │                           │                           │
   │   localStorage│                           │                           │
   │               │                           │                           │
-  │── requests ──►│── Authorization: Bearer ──►│── JwtAuthenticationFilter │
-  │   (protegidas)│    <token>               │── validar token          │
+  │── requests ──►│── Authorization: Bearer ─►│── JwtAuthenticationFilter │
+  │   (protegidas)│    <token>                │── validar token           │
   │               │                           │                           │
-  │◄── respuesta  │◄──── datos ──────────────┘                           │
+  │◄── respuesta  │◄──── datos ───────────────┘                           │
 ```
 
 ---
@@ -219,7 +219,7 @@ Cada componente es autónomo y no depende de `NgModule`. Declara sus propias imp
 
 ```
 ┌─────────────────────────────────────────┐
-│         Componente Standalone            │
+│         Componente Standalone           │
 ├─────────────────────────────────────────┤
 │  @Component({                           │
 │    standalone: true,                    │
@@ -267,7 +267,7 @@ Objetos para transferir datos entre capas sin exponer entidades de dominio.
 │  (JPA)       │         │  (Transfer)  │
 │              │         │              │
 │ - id         │         │ - username   │
-│ - password   │───────►│ - token      │
+│ - password   │────────►│ - token      │
 │ - rol        │         │ - rol        │
 └──────────────┘         └──────────────┘
 ```
